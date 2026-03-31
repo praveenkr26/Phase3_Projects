@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Projects Hub - Praveen (NavGurukul)</title>
+    <link rel="stylesheet" href="./navigation/styles.css">
+    <link rel="stylesheet" href="./navigation/navigation.css">
+</head>
+<body>
+    <div class="projects-hub">
+        <div class="hub-header">
+            <h1 class="hub-title">🚀 Projects Hub</h1>
+            <p class="hub-subtitle">Click on any project to explore</p>
+        </div>
+
+        <div class="projects-grid">
+            <!-- Calculator Project -->
+            <div class="project-card" onclick="navigateTo('./Calculator/index.html')">
+                <div class="card-icon">🧮</div>
+                <h3>Calculator</h3>
+                <p>Beautiful animated calculator with smooth interactions</p>
+                <div class="card-footer">Click to open →</div>
+            </div>
+
+            <!-- Quote of the Day -->
+            <div class="project-card" onclick="navigateTo('./QuoteOfTheDay/index.html')">
+                <div class="card-icon">💭</div>
+                <h3>Quote of the Day</h3>
+                <p>Inspirational quotes generator with beautiful UI</p>
+                <div class="card-footer">Click to open →</div>
+            </div>
+
+            <!-- Simple Quiz -->
+            <div class="project-card" onclick="navigateTo('./SimpleQuiz/index.html')">
+                <div class="card-icon">❓</div>
+                <h3>Simple Quiz</h3>
+                <p>Interactive quiz with categories and score tracking</p>
+                <div class="card-footer">Click to open →</div>
+            </div>
+
+            <!-- Piano -->
+            <div class="project-card" onclick="navigateTo('./Piano/index.html')">
+                <div class="card-icon">🎹</div>
+                <h3>Piano</h3>
+                <p>Beautiful interactive piano with keyboard and mouse support</p>
+                <div class="card-footer">Click to open →</div>
+            </div>
+
+            <!-- Simple To-Do -->
+            <div class="project-card" onclick="navigateTo('./SimpleToDo/index.html')">
+                <div class="card-icon">✓</div>
+                <h3>Simple To-Do</h3>
+                <p>Task management app with add, edit, and delete features</p>
+                <div class="card-footer">Click to open →</div>
+            </div>
+
+            <!-- Tip Calculator -->
+            <div class="project-card" onclick="navigateTo('./TipCalculator/index.html')">
+                <div class="card-icon">💰</div>
+                <h3>Tip Calculator</h3>
+                <p>Smart tip calculator with percentage and custom options</p>
+                <div class="card-footer">Click to open →</div>
+            </div>
+        </div>
+
+        <div class="copyright-footer">© Praveen (NavGurukul)</div>
+    </div>
+
+    <script>
+        function navigateTo(path) {
+            window.location.href = path;
+        }
+    </script>
+    <script src="./navigation/navigation.js"></script>
+</body>
+</html>
